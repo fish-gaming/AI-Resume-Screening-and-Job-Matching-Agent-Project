@@ -126,7 +126,6 @@ This project is licensed under the [NAME HERE] License - see the LICENSE.md file
 
 ## Acknowledgments
 
-* Course: Introduction to Artificial Intelligence.
 * [Ollama](https://ollama.com/) for local LLM inference
 * [ChromaDB](https://www.trychroma.com/) for vector storage and semantic search
 * [Hugging Face](https://huggingface.co/) for the embedding model (sentence-transformers/all-MiniLM-L6-v2)

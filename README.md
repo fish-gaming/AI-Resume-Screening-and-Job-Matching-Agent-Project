@@ -59,7 +59,7 @@ An automatic assessment tool has also been made (experiments.py) to assess the a
    ollama pull qwen3:4b-instruct
    ```
 
-   ### qwen3:8b does work, but it took such a long time that I made qwen3:4b-instruct the main model, and qwen3:8b an optional one
+ qwen3:8b does work, but it took such a long time that I made qwen3:4b-instruct the main model, and qwen3:8b an optional one
 
    ```bash
    ollama pull qwen3:8b

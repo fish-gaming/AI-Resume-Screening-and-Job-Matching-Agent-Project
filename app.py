@@ -34,7 +34,6 @@ st.set_page_config(
     layout="wide",
 )
 
-# Default sample job description 
 SAMPLE_JOB_DESCRIPTION = """Job Title: Junior Artificial Intelligence Developer
 
 The company is looking for a junior AI developer with knowledge of Python programming, machine learning, and database systems.

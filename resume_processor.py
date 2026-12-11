@@ -79,7 +79,7 @@ def load_pdfs_from_folder(source_path): # returns (documents, errors)
     return documents, errors
 
 
-# load multiple PDFs from Streamlit's st.file_uploader 
+# load multiple pdfs from streamlit's st.file_uploader 
 def load_uploaded_pdfs(uploaded_files): # returns (documents, errors)
     documents = []
     errors = []

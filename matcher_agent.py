@@ -25,7 +25,7 @@ STRICT RULES:
 #def call_ollama(messages, model = qwen3:8b, timeout = 120.0, max_tokens: int = 200):
 
 # send a message list to ollama and return the assistant reply
-def call_ollama(messages, model = DEFAULT_LLM_MODEL, timeout = DEFAULT_TIMEOUT, max_tokens: int = 900):
+def call_ollama(messages, model = DEFAULT_LLM_MODEL, timeout = DEFAULT_TIMEOUT, max_tokens = 900):
     
     client = ollama.Client(timeout=timeout) # make custom client connected to local ollama
     
